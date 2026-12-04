@@ -32,6 +32,6 @@ search:
         - commenting
         - tagging
 theme:
-  appearance: dark
-  accentColor: red
-  grayColor: sand
+  appearance: light
+  accentColor: grass
+  grayColor: gray
